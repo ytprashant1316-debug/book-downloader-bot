@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+cookies.json
+*.session
+*.session-journal
+
+# Local runtime config & state
+config.json
+bot_config.json
+pm_users.json
+download_counts.json
+
+# Databases & downloaded files
+*.db
+*.db-wal
+*.db-shm
+downloads/
+assets/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

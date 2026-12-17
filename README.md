@@ -1,5 +1,7 @@
 # Anna's Archive & Libgen Book Downloader
 
+[![Try on Telegram](https://img.shields.io/badge/Try%20on-Telegram%20(@bookpdf90bot)-26A5E4?logo=telegram&logoColor=white)](https://t.me/bookpdf90bot)
+
 A Python toolkit for searching and downloading e-books (PDF, EPUB, etc.) from Libgen mirrors with automatic mirror discovery. It includes a full-featured **multi-user Telegram bot** (`telegram_bot.py`) and an **interactive CLI** (`main.py`) backed by local SQLite caching.
 
 ---
